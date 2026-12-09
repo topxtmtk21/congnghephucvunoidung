@@ -1014,4 +1014,19 @@ $('proposal-copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(proposalText);$('proposal-status').textContent='Đã sao chép phần đề xuất.'}
  catch{showProposal(false)}
 };
-</script></body></html>
+</script>
+<!-- Integrated Attachments Dock for Netlify Presentation -->
+<style>
+#tn-attach-dock{position:fixed;left:16px;bottom:16px;z-index:99999;display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:rgba(7,30,42,0.92);backdrop-filter:blur(10px);border:1px solid rgba(56,189,248,0.45);border-radius:999px;padding:7px 12px;box-shadow:0 10px 28px rgba(0,0,0,0.42);font-family:"Segoe UI",system-ui,sans-serif;font-size:12.5px}
+#tn-attach-dock span{color:#99f6e4;font-weight:700;padding:0 4px}
+#tn-attach-dock a{color:#fff;text-decoration:none;background:linear-gradient(135deg,#0ea5a4,#0284c7);padding:5px 12px;border-radius:999px;font-weight:700;transition:transform .15s,box-shadow .15s;white-space:nowrap}
+#tn-attach-dock a:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(14,165,164,0.55)}
+#tn-attach-dock a.alt{background:linear-gradient(135deg,#d97706,#b45309)}
+</style>
+<nav id="tn-attach-dock" aria-label="Tài liệu tương tác đính kèm">
+  <span>📎 Minh họa trực tiếp:</span>
+  <a href="./Thanh%20Ni%C3%AAn%20-%20B%C3%A0i%20m%E1%BA%ABu%20t%C6%B0%C6%A1ng%20t%C3%A1c%20xe%20bu%C3%BDt%20v%C3%A0%20metro.html" target="_blank" rel="noopener">🚇 3D Xe buýt &amp; Metro</a>
+  <a class="alt" href="./Thanh%20Ni%C3%AAn%20-%20%C4%90%E1%BB%91i%20chi%E1%BA%BFu%20tr%C6%B0%E1%BB%9Bc%20v%C3%A0%20sau%20-%20L%E1%BB%85%20%C4%91%C3%B3n%20T%E1%BB%95ng%20th%E1%BB%91ng%20Tajikistan.html" target="_blank" rel="noopener">📰 Đối chiếu Lễ đón TT Tajikistan</a>
+</nav>
+
+</body></html>
